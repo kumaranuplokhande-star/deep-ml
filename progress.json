@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:39:10.598Z",
+  "generated_at": "2026-12-09T21:42:19.935Z",
   "items": {
     "problem:121": {
       "kind": "problem",
@@ -185,6 +185,17 @@
       "last_pushed_at": "2026-12-09T21:39:08.346Z",
       "language": "python",
       "lines": 9
+    },
+    "math:11": {
+      "kind": "math",
+      "id": "11",
+      "title": "Determinants and Trace",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/11",
+      "path": "math/0011-determinants-and-trace",
+      "first_solved_at": "2026-12-09T21:42:18.536Z",
+      "last_pushed_at": "2026-12-09T21:42:18.536Z"
     }
   }
 }
